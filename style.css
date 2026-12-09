@@ -114,3 +114,29 @@ p {
 .now li {
   margin-bottom: 15px;
 }
+/* Portfolio homepage */
+.portfolio { max-width: 900px; }
+.portfolio a { color: #174da2; text-underline-offset: .2em; }
+.portfolio a:focus-visible, .portfolio summary:focus-visible {
+  outline: 2px solid #174da2; outline-offset: 4px;
+}
+.portfolio .portfolio-intro { margin-bottom: 2.6rem; }
+.portfolio-intro h1 { font-size: clamp(2rem, 6vw, 3.35rem); line-height: 1.06; }
+.portfolio-intro p { margin: .65rem 0 .9rem; }
+.portfolio-intro nav, .portfolio-footer { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; }
+.portfolio .portfolio-work { margin-bottom: 1.65rem; }
+.portfolio-work > h2 { margin-bottom: .95rem; font-size: 1.1rem; letter-spacing: .055em; }
+.work-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.work-card { border: 1px solid #cecece; padding: 1rem; background: #fafafa; min-width: 0; }
+.work-card h3 { margin: 0 0 .65rem; text-transform: none; }
+.work-card .project-shot { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: top; border: 1px solid #dedede; margin: 0 0 .72rem; }
+.work-card p { margin-bottom: .7rem; }
+.work-card > a { display: inline-block; margin: .1rem .75rem .1rem 0; font-size: .91rem; }
+.portfolio-more { border-top: 1px solid #cecece; padding: .9rem 0; }
+.portfolio-more summary { cursor: pointer; }
+.portfolio-more[open] > div { margin-top: 1rem; }
+.portfolio-more .project-item { margin-bottom: 1.4rem; }
+.portfolio-more .more-label { margin: 1.6rem 0 .75rem; font-size: 1rem; }
+.portfolio-footer { justify-content: space-between; padding-top: .65rem; border-top: 1px solid #cecece; font-size: .9rem; }
+@media (max-width: 650px) { .work-grid { grid-template-columns: minmax(0, 1fr); } }
+
