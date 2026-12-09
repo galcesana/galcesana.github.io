@@ -1,90 +1,50 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Gal Cesana</title>
-  <link rel="icon" href="/favicon.ico?v=white" type="image/x-icon" />
-  <meta name="description" content="Gal Cesana, software engineer in identity security. Selected work: HUJI Run and NBA Predict." />
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&display=swap"
-    rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=5" />
+  <meta name="description" content="Gal Cesana. Software engineer in identity security at CrowdStrike.">
+  <link rel="icon" href="/favicon.ico?v=white" type="image/x-icon">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #fdfcf9; color: #20201e; font: 1rem/1.6 ui-monospace, "SFMono-Regular", Consolas, monospace; }
+    main { width: min(100% - 3rem, 35rem); margin: clamp(3rem, 12vh, 7rem) auto 3rem; }
+    h1 { font-size: clamp(2rem, 7vw, 2.875rem); letter-spacing: -.045em; line-height: 1.1; margin: 0 0 .65rem; }
+    p { margin: 0; }
+    a { color: inherit; text-underline-offset: .2em; }
+    a:hover { color: #174da2; }
+    a:focus-visible { outline: 2px solid #174da2; outline-offset: 4px; }
+    nav { display: flex; flex-wrap: wrap; gap: .35rem 1.2rem; margin-top: 1rem; }
+    section { margin-top: 2.25rem; border-top: 1px solid #dddcd7; padding-top: 1.15rem; }
+    h2 { font-size: .8rem; font-weight: 600; letter-spacing: .085em; text-transform: uppercase; margin: 0 0 .65rem; }
+    dl { margin: 0 0 .9rem; }
+    dt { font-weight: 650; }
+    dd { color: #4f4f4a; margin: 0 0 .65rem; }
+    .more { font-size: .9rem; }
+  </style>
 </head>
-
 <body>
-  <main class="container portfolio">
-    <header class="intro portfolio-intro">
-      <h1>GAL CESANA</h1>
+  <main>
+    <header>
+      <h1>Gal Cesana</h1>
       <p>I build identity security software at CrowdStrike.</p>
-      <nav aria-label="Quick links">
-        <a href="assets/docs/Gal-Cesana-CV.pdf">Résumé</a>
+      <nav aria-label="Profile links">
+        <a href="/assets/docs/Gal-Cesana-CV.pdf">Résumé</a>
         <a href="https://github.com/galcesana">GitHub</a>
         <a href="https://www.linkedin.com/in/gal-cesana-844509217/">LinkedIn</a>
       </nav>
     </header>
-
-    <section class="portfolio-work" aria-labelledby="work-heading">
+    <section aria-labelledby="work-heading">
       <h2 id="work-heading">Selected work</h2>
-      <div class="work-grid">
-        <article class="work-card">
-          <h3>HUJI Run</h3>
-          <img class="project-shot" src="assets/previews/huji.webp" width="960" height="540" alt="HUJI Run public landing page" decoding="async" />
-          <p>Co-built with my university running coach. Coaches can manage the roster and training schedule in one place; runners sync their workouts from Strava.</p>
-          <a href="https://huji-run.galcesana.com">Open HUJI Run ↗</a>
-          <a href="https://github.com/galcesana/huji-run">Source ↗</a>
-        </article>
-        <article class="work-card">
-          <h3>NBA Predict</h3>
-          <img class="project-shot" src="assets/previews/nba.webp" width="960" height="540" alt="NBA Predict dashboard showing the pregame forecast slate" decoding="async" />
-          <p>Pregame win probabilities with <strong>11% lower log loss</strong> than a home-team baseline on held-out games.</p>
-          <a href="https://nba-predict-gc.streamlit.app/">View forecasts ↗</a>
-          <a href="https://github.com/galcesana/nba-predict">Source and benchmark ↗</a>
-        </article>
-      </div>
+      <dl>
+        <dt><a href="https://huji-run.galcesana.com/">HUJI Run</a></dt>
+        <dd>Training and Strava sync for my university running team.</dd>
+        <dt><a href="https://nba-predict-gc.streamlit.app/">NBA Predict</a></dt>
+        <dd>Pregame NBA forecasts with 11% lower log loss than a home-team baseline on held-out games.</dd>
+      </dl>
+      <p class="more"><a href="/work.html">More work and research</a></p>
     </section>
-
-    <details class="portfolio-more">
-      <summary>More projects and research</summary>
-      <div>
-        <div class="project-item">
-        <h3>PIKOD · REAL-TIME ALERT BOT</h3>
-        <p>The Go service forwards Home Front Command alerts to Telegram, filters them by each chat's subscribed cities, and suppresses duplicates. I built and integrated a Python service that uses historical alerts to estimate which Tel Aviv zones may receive a siren.</p>
-        <p><a href="https://github.com/galcesana/alarm-predict" target="_blank" rel="noopener">View experimental predictor code</a></p>
-        <p>Go · Python · Telegram<br>2026</p>
-      </div>
-
-    </section>
-
-    
-    <section id="research">
-      <h2>RESEARCH</h2>
-
-      <div class="project-item">
-        <h3>RECONSTRUCTING BLOOD CANCER EVOLUTION</h3>
-        <p><a href="assets/docs/Hackathon%20Report.pdf" target="_blank" rel="noopener">Read the hackathon report</a></p>
-        <p>My Hebrew University hackathon team built a pipeline that turned genomic variants into evolutionary trees to study when cancer-driving mutations emerged. We used it to test how much of a published study we could reproduce.</p>
-        <p>Python · SAMtools · Phylogenetics · 2025</p>
-      </div>
-
-      <div class="project-item">
-        <h3>FIRST-PERSON BIAS IN LLMS</h3>
-        <p><a href="assets/docs/ANLP_project.pdf" target="_blank" rel="noopener">Read the research report</a></p>
-        <p>My team held persona details constant and switched between first- and third-person framing to test how grammatical perspective affected sentiment and engagement in Qwen, Mistral, and Gemma.</p>
-        <p>Python · PyTorch · Transformers · 2025</p>
-      </div>
-    </section>
-        <p><a href="polaroid-it/">Polaroid-it</a></p>
-      </div>
-    </details>
-
-    <footer class="portfolio-footer">
-      <a href="mailto:galcesana8@gmail.com">Email</a>
-      <a href="/onlyfans" aria-label="Easter egg">Easter egg</a>
-    </footer>
   </main>
 </body>
 </html>
-
